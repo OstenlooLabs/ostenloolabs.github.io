@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research — Ostenloo Labs</title>
+<meta name="description" content="Research at Ostenloo Labs: unsupervised recovery of the refusal direction, refusal geometry on real user data, and Jacobian-based lenses for reading model computation.">
+<link rel="canonical" href="https://ostenloolabs.github.io/research.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ostenloo Labs">
+<meta property="og:title" content="Research — Ostenloo Labs">
+<meta property="og:description" content="Unsupervised recovery of the refusal direction, refusal geometry on real user data, and Jacobian-based lenses.">
+<meta property="og:url" content="https://ostenloolabs.github.io/research.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Research — Ostenloo Labs">
+<meta name="twitter:description" content="Unsupervised recovery of the refusal direction, refusal geometry on real user data, and Jacobian-based lenses.">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="/"><img src="/assets/logo.svg" alt="" aria-hidden="true" width="22" height="22">Ostenloo Labs</a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/research.html" aria-current="page">Research</a></li>
+        <li><a href="/writing.html">Writing</a></li>
+        <li><a href="/about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <h1>Research</h1>
+    <p class="lede">We study how language models represent refusal, whether those representations can be found without labels, and whether they hold up outside curated benchmarks.</p>
+
+    <article class="project" id="geometries">
+      <div class="project-head">
+        <h2>Geometries of LLMs</h2>
+        <span class="pill pill--published">Published</span>
+      </div>
+      <p class="meta">Post 1 · LessWrong · 22 Oct 2026</p>
+      <p>Shows that the top principal component of pooled residual-stream activations recovers the diff-in-means refusal direction of Arditi et al. (cos ≈ 0.97–0.99) on Llama-3.1-8B-Instruct and Qwen2.5-7B-Instruct, and maps where it breaks under class imbalance. Isomap comparisons are included.</p>
+      <p class="q">Can the refusal direction be recovered without harmful/harmless labels, and when does the unsupervised estimate stop agreeing with the supervised one?</p>
+      <ul class="links">
+        <li><a href="https://www.lesswrong.com/posts/oTnoQbqnXiNB5umkD/exploring-unsupervised-methods-for-recovering-the-refusal" rel="noopener">LessWrong post →</a></li>
+        <li><a href="https://github.com/ostenloo/unsupervised_refusal_direction" rel="noopener">Code →</a></li>
+      </ul>
+    </article>
+
+    <article class="project" id="real-user-data">
+      <div class="project-head">
+        <h2>Refusal geometry on real user data</h2>
+        <span class="pill pill--progress">In progress</span>
+      </div>
+      <p class="meta">Post 2</p>
+      <p>Extends Post 1 to real first-turn prompts from LMSYS-Chat-1M (primary) and WildChat (replication). It separates content labels (moderation flags) from behavior labels (the model's own refusals) to ask whether the unsupervised axis tracks <em>what was asked</em> or <em>what the model does</em>, and splits failures into base-rate versus distribution-shift effects. Causal ablation checks and pre-registered predictions are part of the design.</p>
+      <p class="q">Does the unsupervised refusal axis survive natural base rates and distribution shift — and is it measuring the request or the response?</p>
+      <p class="note">Data note: LMSYS-Chat-1M terms prohibit redistribution; only aggregate results and code are released.</p>
+    </article>
+
+    <article class="project" id="lenses">
+      <div class="project-head">
+        <h2>Lens methods (J-lens / J++ lens)</h2>
+        <span class="pill pill--progress">In progress</span>
+      </div>
+      <p>Exploring Jacobian-based lenses for reading a model's per-prompt computation, including how much a lens's readings depend on the corpus it was fit on.</p>
+      <p class="q">What does a Jacobian-based lens actually tell us about a single forward pass, and how much of that is an artifact of the fitting corpus?</p>
+    </article>
+
+    <article class="project" id="other">
+      <div class="project-head">
+        <h2>Other projects</h2>
+      </div>
+      <ul>
+        <li><strong>SWAY</strong> — benchmark of LLM therapist competence and sycophancy. <span class="pill pill--progress">In progress</span></li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Ostenloo Labs LLC · Dallas, TX</p>
+    <ul>
+      <li><a href="https://github.com/ostenloolabs" rel="noopener">GitHub</a></li>
+      <li><a href="mailto:ostenloolabs@gmail.com">ostenloolabs@gmail.com</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
